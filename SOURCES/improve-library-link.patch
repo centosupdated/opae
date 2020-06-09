@@ -1,0 +1,16 @@
+diff -rup opae-1.4.1-1.orig/opae-libs/libopaecxx/CMakeLists.txt opae-1.4.1-1/opae-libs/libopaecxx/CMakeLists.txt
+--- opae-1.4.1-1.orig/opae-libs/libopaecxx/CMakeLists.txt	2020-04-20 06:45:25.055518486 -0700
++++ opae-1.4.1-1/opae-libs/libopaecxx/CMakeLists.txt	2020-04-20 06:50:19.498371275 -0700
+@@ -40,6 +40,10 @@ set(OPAECXXCORE_SRC
+ 
+ opae_add_shared_library(TARGET opae-cxx-core
+     SOURCE ${OPAECXXCORE_SRC}
++      LIBS
++        opae-c
++        ${CMAKE_THREAD_LIBS_INIT}
++        ${libuuid_LIBRARIES}
+     VERSION ${OPAE_VERSION}
+     SOVERSION ${OPAE_VERSION_MAJOR}
+     COMPONENT opaecxxcorelib
+Only in opae-1.4.1-1/opae-libs/libopaecxx: CMakeLists.txt~
+Only in opae-1.4.1-1.orig/opae-libs/libopaecxx: CMakeLists.txt.rej
