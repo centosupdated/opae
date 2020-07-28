@@ -1,0 +1,13 @@
+diff -rup opae-1.4.1-1.orig/tools/CMakeLists.txt opae-1.4.1-1/tools/CMakeLists.txt
+--- opae-1.4.1-1.orig/tools/CMakeLists.txt	2020-07-14 14:03:22.165674256 -0400
++++ opae-1.4.1-1/tools/CMakeLists.txt	2020-07-14 14:04:05.942469002 -0400
+@@ -36,7 +36,7 @@ opae_add_subdirectory(fpgad)
+ 
+ # extra
+ opae_add_subdirectory(extra/userclk)
+-opae_add_subdirectory(extra/packager)
++#opae_add_subdirectory(extra/packager)
+ opae_add_subdirectory(extra/c++utils)
+ opae_add_subdirectory(extra/fpgadiag)
+ opae_add_subdirectory(extra/mmlink)
+Only in opae-1.4.1-1/tools: CMakeLists.txt~
